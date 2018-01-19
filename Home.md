@@ -1,0 +1,2 @@
+# What is Mixmcl
+This ROS package provide two algorithms for 2D grid-based Mobile Robot Localization. The class of the algorithms is Monte Carlo Localization with mixture proposal distributions, also known as Mixture MCL. The first algorithm is the conventional one that takes use of preprocessing mechanism for drawing samples from measurement model. Another algorithm is Mixture MCL by using Differential Evolution Markov Chains for drawing samples.
