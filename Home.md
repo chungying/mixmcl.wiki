@@ -8,4 +8,4 @@ This ROS package provide several algorithms for 2D grid-based Mobile Robot Local
 
 * Grid-based Markov Localization: This algorithm generate a grid-based histogram at each update which is a ground truth of distribution of robot pose. At each update, a KL-divergence value is calculated from the ground truth distribution to the distribution of each of other algorithms.
 
-<video src="video.mp4" width="320" height="200" controls preload></video>
+<video src="video/ex3/amcl_mp2000_ri1.mp4" width="320" height="200" controls preload></video>
